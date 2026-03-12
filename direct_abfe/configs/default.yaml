@@ -1,0 +1,78 @@
+# the maximum change the ligand COM - pocket COM distance
+# can have before the ligand is considered to have left the pocket
+max_lig_poc_com_dist_change: 5.0 # nm
+  
+md_protocols:
+  rec:
+    type: multi
+    time: 10 # ns
+    n_sims: 10
+    fresh_start: false
+    report_interval: 1000 # steps
+    minimize: true
+    equil_restraint_sigmas: [0.05, 0.25, 0.5] # nm
+    equil_restraint_times: [0.05, 0.05, 0.05] # ns
+    subsampling:
+      type: mbar
+      burnin: 0.1 # ns
+  lig:
+    type: single
+    time: 10 # ns
+    fresh_start: false
+    report_interval: 1000 # steps
+    minimize: true
+    equil_restraint_sigmas: [0.05, 0.25, 0.5] # nm
+    equil_restraint_times: [0.05, 0.05, 0.05] # ns
+    subsampling:
+      type: mbar
+      burnin: 0.1 # ns
+  lr:
+    type: single
+    time: 2.0 # ns
+    fresh_start: false
+    report_interval: 1000 # steps
+    minimize: true
+    equil_restraint_sigmas: [0.05, 0.25, 0.5] # nm
+    equil_restraint_times: [0.05, 0.05, 0.05] # ns
+    subsampling:
+      type: mbar
+      burnin: 0.1 # ns
+
+md_systems:
+  solvation:
+    lig: obc2
+    lr: obc2
+    rec: obc2
+
+restraint:
+  type: bingham # or harmonic
+  bandwidth: null
+  symmetric: true # should we account for symmetry via graph isomorphism?
+
+dbfe:
+  T: 300 # K
+  # the maximum Lennard-Jones energy that a single lig, rec atom pair
+  # can have before being excluded from the calculation
+  lj_cutoff: 2.0 #kcal/mol
+  max_lig_transformations: 1000
+  pairs_to_check: 1000000000
+  lig_filter_transformations: null # 1
+  rec_filter_transformations: null # 1
+  # maximum distance between ANY lig, rec atoms before combo is rejected
+  max_lr_distance: 1.0 # nm
+  max_samples: 5000
+  try_sampling_again: true
+  n_bootstrap: 0
+  calc_enthalpy: true
+
+yank:
+  fragment: v13_harmonic
+  mobley: v16_mobley
+
+benchmarks:
+  output_version: default
+  cache_version: v4
+  fragment:
+    use_same_rec: false
+  mobley:
+    use_same_rec: true

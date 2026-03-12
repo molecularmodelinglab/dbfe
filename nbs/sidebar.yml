@@ -1,0 +1,20 @@
+website:
+  sidebar:
+    contents:
+      - index.ipynb
+      - 00_core.ipynb
+      - 00_utils.ipynb
+      - 01_simulation.ipynb
+      - 02_pocket_metadynamics.ipynb
+      - 04_benchmarks.ipynb
+      - 04_transformation.ipynb
+      - 05_harmonic_restraint.ipynb
+      - 06_dbfe.ipynb
+      - 07_dbfe_rel.ipynb
+      - 13_dbfe_benchmark.ipynb
+      - 13_dbfe_rel_benchmark.ipynb
+      - 14_yank_benchmark.ipynb
+      - 15_gnina_benchmark.ipynb
+      - 15_save_prmtops.ipynb
+      - 16_benchmark_analysis.ipynb
+      - 17_run.ipynb

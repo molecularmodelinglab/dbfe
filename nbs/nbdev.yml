@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "direct_abfe"
+  site-url: "https://molecularmodellinglab.github.io/direct_abfe"
+  description: "Absolute binding free energy without alchemy"
+  repo-branch: main
+  repo-url: "https://github.com/molecularmodellinglab/direct_abfe"

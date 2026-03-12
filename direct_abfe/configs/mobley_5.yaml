@@ -1,0 +1,14 @@
+
+md_protocols:
+  rec:
+    type: single
+    time: 5 # ns
+  lig:
+    type: single
+    time: 5 # ns
+  lr:
+    type: single
+    time: 5 # ns
+
+benchmarks:
+  output_version: mobley_5

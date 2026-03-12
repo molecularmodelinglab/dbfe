@@ -1,0 +1,18 @@
+
+md_protocols:
+  rec:
+    type: multi
+    time: 10 # ns
+    n_sims: 10
+  lig:
+    type: single
+    time: 5 # ns
+  lr:
+    type: single
+    time: 5 # ns
+
+dbfe:
+  n_bootstrap: 1000
+
+benchmarks:
+  output_version: v4_mobley

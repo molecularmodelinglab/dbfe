@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "direct_abfe"
+dynamic = ["version"]
+description = "Absolute binding free energy without alchemy"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [{name = "Michael Brocidiacono", email = "mixarcidiacono@gmail.com"}]
+keywords = ['ABFE', 'molecular', 'dynamics']
+classifiers = ["Natural Language :: English", "Intended Audience :: Developers", "Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Programming Language :: Python :: 3 :: Only"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/mixarcid/direct_abfe"
+Documentation = "https://mixarcid.github.io/direct_abfe"
+
+[project.entry-points.nbdev]
+direct_abfe = "direct_abfe._modidx:d"
+
+
+[project.scripts]
+dbfe = "direct_abfe.run:run"
+
+[tool.setuptools.dynamic]
+version = {attr = "direct_abfe.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["direct_abfe"]
+
+[tool.nbdev]
+custom_sidebar = false

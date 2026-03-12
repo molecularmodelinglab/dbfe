@@ -1,0 +1,6 @@
+include settings.ini
+include LICENSE
+include CONTRIBUTING.md
+include README.md
+include direct_abfe/configs/*.yaml
+recursive-exclude * __pycache__

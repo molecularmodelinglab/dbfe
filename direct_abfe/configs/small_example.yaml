@@ -1,0 +1,18 @@
+
+md_protocols:
+  rec:
+    type: single
+    time: 0.5
+    min_burnin: 0.1 # ns
+  lig:
+    type: single
+    time: 0.5 # ns
+    min_burnin: 0.1 # ns
+  lr:
+    type: single # yank
+    time: 0.5 # ns
+    min_burnin: 0.1 # ns
+
+dbfe:
+  pairs_to_check: 100000000
+  n_bootstrap: 0

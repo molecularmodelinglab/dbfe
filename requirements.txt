@@ -1,0 +1,13 @@
+nptyping
+pre-commit
+dataclassy
+scipy
+py3dmol
+nbdev
+omegaconf
+pandas==2.0.0
+pykdtree
+joblib
+scikit-learn
+spyrmsd
+pdbfixer
