@@ -1,6 +1,6 @@
 # DBFE
 
-Here is the code for running and benchmarking **Direct Absolute Binding Free Energy (DBFE)**, a new method for estimating binding free energies without alchemical intermediates in implicit solvent.
+Here is the code for running and benchmarking **Direct Absolute Binding Free Energy (DBFE)**, a new method for estimating binding free energies without alchemical intermediates in implicit solvent. Check out the [paper](https://arxiv.org/abs/2603.12253)!
 
 ## Setting up environment
 ```bash
